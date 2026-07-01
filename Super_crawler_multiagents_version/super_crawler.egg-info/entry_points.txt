@@ -1,0 +1,2 @@
+[console_scripts]
+super-crawler = super_crawler.cli:main
